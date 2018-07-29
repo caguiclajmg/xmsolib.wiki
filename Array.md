@@ -1,5 +1,3 @@
-# Array
-
 ***
 
 `Function Array_Count(ByRef arr as Variant) as Long`
